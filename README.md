@@ -43,6 +43,7 @@ Full discussion in [`presentation/Brain_Tumor_Classification.pdf`](presentation/
 brain-tumor-mri-classification/
 ├── brain_tumor_classification.ipynb   # data, models, comparison, tuning, external test
 ├── presentation/Brain_Tumor_Classification.pdf
+├── presentation/final_run_notebook_export.pdf   # PDF export of the final Colab run
 └── requirements.txt
 ```
 
